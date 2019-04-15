@@ -14,7 +14,7 @@ bottle_recyklovano
 
 bicycle
 
-bycycle_ano
+bicycle_ano
 
 bicycle_prace
 
